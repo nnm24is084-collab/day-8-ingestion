@@ -42,3 +42,12 @@ python test_questions.py
 - Heading-based hit rate: 100%
 
 See comparison.md for detailed results.
+
+## Evaluation Methodology
+
+- Used the same 10 test questions for both chunking strategies.
+- Retrieved the top 3 matching chunks for each question.
+- Checked retrieved results against the expected document and keywords.
+- Recorded the retrieval hit rate and average chunk size.
+- Both strategies achieved 10/10 hits (100%).
+
