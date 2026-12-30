@@ -6,7 +6,7 @@ from ingest.chunker import fixed_size_chunk, heading_based_chunk
 
 COLLECTION = "manual_chunks"
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
+model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
 client = QdrantClient(path="./qdrant_data")
 
 
@@ -105,9 +105,9 @@ if __name__ == "__main__":
 
     print("\nTesting search:")
     results = search_chunks(
-        "How can employees request leave?",
-        strategy="heading"
-    )
+    "ஊழியர்கள் விடுப்பு எப்படிக் கோரலாம்?",
+    strategy="heading"
+)
 
     for result in results:
         print("\nScore:", round(result.score, 4))
